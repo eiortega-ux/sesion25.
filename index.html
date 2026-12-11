@@ -1,0 +1,1022 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Página personal de Erick">
+    <meta name="author" content="Erick Israel Ortega Robles">
+
+    <title>Página de Erick</title>
+
+  <!-- Cargamos el CSS de Bootstrap desde Internet -->
+
+<link rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+
+<!-- Chicos, Bootstrap Icons es una biblioteca que nos
+     permite utilizar iconos sin descargar imágenes.
+     Es independiente de la biblioteca de Bootstrap. -->
+
+<link rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+<!-- Conectamos nuestro propio archivo CSS -->
+
+<link rel="stylesheet" href="style.css">
+
+
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .carousel-item img {
+            width: 100%;
+            height: 450px;
+            object-fit: cover;
+        }
+
+        .card-img-top {
+            height: 250px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+
+<body>
+
+    <body>
+
+<main class="container mt-4 mb-4" id="inicio">
+
+    <!-- Encabezado -->
+    <header>
+        <h1>Bienvenido a la página de Erick</h1>
+        <p>Esta es una simple página web creada con HTML.</p>
+    </header>
+
+    <!-- Alerta de bienvenida -->
+    <div class="alert alert-info" role="alert">
+        ¡Bienvenido! Aquí comparto mis gustos por la programación, la comida, el cine, la música y los videojuegos.
+    </div>
+
+    <!-- Menú de navegación -->
+    <nav class="navbar navbar-expand-lg bg-light mb-4">
+        <div class="container-fluid">
+
+            <a class="navbar-brand" href="#inicio">Página de Erick</a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+                <div class="d-flex flex-wrap gap-2">
+
+                    <a href="#pasatiempos" class="btn btn-primary">
+                        Mis pasatiempos
+                    </a>
+
+                    <a href="#comidas" class="btn btn-success">
+                        Mis comidas favoritas
+                    </a>
+
+                    <a href="#planes" class="btn btn-warning">
+                        Mis planes para desconectarme
+                    </a>
+
+                </div>
+            </div>
+        </div>
+    </nav>
+
+<!-- =========== NAVS: ENLACES DE NAVEGACIÓN ================= -->
+
+<!-- nav crea una lista de navegación con Bootstrap -->
+<!-- Cada enlace lleva a una sección de nuestra página -->
+<ul class="nav">
+
+    <!-- nav-item representa cada elemento del menú -->
+    <li class="nav-item">
+
+        <!-- nav-link da formato al enlace -->
+        <!-- href busca el elemento que tenga id="pasatiempos" -->
+        <a class="nav-link active" href="#pasatiempos">
+            Mis pasatiempos
+        </a>
+    </li>
+
+    <li class="nav-item">
+        <a class="nav-link" href="#comidas">
+            Mis comidas
+        </a>
+    </li>
+
+    <li class="nav-item">
+        <a class="nav-link" href="#planes">
+            Mis planes
+        </a>
+    </li>
+
+</ul>
+
+    <!-- presentación -->
+    <section>
+        <h2>Me gusta mucho la clase del profe Joaquín</h2>
+        <h3>Me gustan mucho los taquitos</h3>
+        <h4>Me gusta mucho la música y ver pelis con mi novia</h4>
+        <h5>Me gustan mucho los corridos</h5>
+        <h6>Mi pasatiempo favorito es jugar FC 27 con mi hermano</h6>
+    </section>
+
+    <!-- Carrusel de imágenes -->
+    <section class="mt-4">
+
+        <h2 class="text-primary">Mis gustos en imágenes</h2>
+
+        <div id="carrusel" class="carousel slide" data-bs-ride="carousel">
+
+            <!-- Indicadores -->
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carrusel"
+                    data-bs-slide-to="0" class="active"
+                    aria-label="Imagen 1"></button>
+
+                <button type="button" data-bs-target="#carrusel"
+                    data-bs-slide-to="1"
+                    aria-label="Imagen 2"></button>
+
+                <button type="button" data-bs-target="#carrusel"
+                    data-bs-slide-to="2"
+                    aria-label="Imagen 3"></button>
+            </div>
+
+            <!-- Imágenes del carrusel -->
+            <div class="carousel-inner">
+
+                <div class="carousel-item active">
+                    <img src="img/videojuegos.png"
+                        class="d-block w-100"
+                        alt="Videojuegos">
+                </div>
+
+                <div class="carousel-item">
+                    <img src="img/fc27.jpg"
+                        class="d-block w-100"
+                        alt="FC 27">
+                </div>
+
+                <div class="carousel-item">
+                    <img src="img/gta 6.png"
+                        class="d-block w-100"
+                        alt="GTA 6">
+                </div>
+
+            </div>
+
+            <!-- Botón anterior -->
+            <button class="carousel-control-prev" type="button"
+                data-bs-target="#carrusel"
+                data-bs-slide="prev">
+
+                <span class="carousel-control-prev-icon"></span>
+                <span class="visually-hidden">Anterior</span>
+            </button>
+
+            <!-- Botón siguiente -->
+            <button class="carousel-control-next" type="button"
+                data-bs-target="#carrusel"
+                data-bs-slide="next">
+
+                <span class="carousel-control-next-icon"></span>
+                <span class="visually-hidden">Siguiente</span>
+            </button>
+
+        </div>
+    </section>
+
+
+
+    <!-- Tarjetas -->
+    <section class="mt-4">
+
+        <h2 class="text-primary">Acerca de mis gustos</h2>
+
+        <div class="row g-4">
+
+            <!-- Tarjeta de programación -->
+            <div class="col-md-4">
+                <div class="card h-100">
+                     <img src="https://mundobytes.com/wp-content/uploads/2025/01/programacion-sdk.jpg"
+                        class="card-img-top"
+                        alt="Programación">
+                    <div class="card-body">
+                        <h3 class="card-title">Programación</h3>
+
+                        <p class="card-text">
+                            Me gusta mucho la programación y aprender cosas nuevas.
+                        </p>
+
+                        <a href="#planes" class="btn btn-primary">
+                            Conoce mis planes
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tarjeta de videojuegos -->
+            <div class="col-md-4">
+                <div class="card h-100">
+
+                    <img src="img/videojuegos.png"
+                        class="card-img-top"
+                        alt="Videojuegos">
+
+                    <div class="card-body">
+                        <h3 class="card-title">Videojuegos</h3>
+
+                        <p class="card-text">
+                            Me gusta jugar FC 27 con mi hermano y tengo muchas ganas de jugar GTA 6.
+                        </p>
+
+                        <a href="#pasatiempos" class="btn btn-success">
+                            Mis pasatiempos
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tarjeta del gimnasio -->
+            <div class="col-md-4">
+                <div class="card h-100">
+
+                    <img src="https://tse3.mm.bing.net/th/id/OIP.TluX7LHsCXN5MlvxFFafZAHaJQ?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+                        class="card-img-top"
+                        alt="Gym">
+
+                    <div class="card-body">
+                        <h3 class="card-title">Gimnasio</h3>
+
+                        <p class="card-text">
+                            Me gusta mucho ir al gym y mejorar mi condición física.
+                        </p>
+
+                        <a href="#pasatiempos" class="btn btn-secondary">
+                            Mis actividades
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tarjeta de NFL -->
+            <div class="col-md-4">
+                <div class="card h-100">
+
+                    <div class="card-header">
+                        Mi deporte favorito
+                    </div>
+
+                    <img src="https://ds-images.bolavip.com/news/image?src=https://images.bolavip.com/webp/mx/full/BMX_20250529_BMX_303439_GettyImages-2217165340-1024x683_ebd5da0b.webp&width=1024&height=683"
+                        class="card-img-top"
+                        alt="Futbol">
+
+                    <div class="card-body">
+                        <h3 class="card-title">Futbol</h3>
+
+                        <p class="card-text">
+                            Me gusta ver los partidos de mi equipo favorito.
+                        </p>
+
+                        <a href="#pasatiempos" class="btn btn-danger">
+                            Conoce mis gustos
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tarjeta de películas -->
+            <div class="col-md-4">
+                <div class="card h-100">
+
+                    <img src="https://www.slashfilm.com/img/gallery/pixar-marvel-disney-hoping-add-characters/intro-import.jpg"
+                        class="card-img-top"
+                        alt="Películas">
+
+                    <div class="card-body">
+                        <h3 class="card-title">Películas</h3>
+
+                        <p class="card-text">
+                            Me gusta ver películas y pasar tiempo con mi novia.
+                        </p>
+
+                        <a href="#planes" class="btn btn-warning">
+                            Mis planes
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tarjeta de música -->
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <img src="https://mljazbjv3ojr.i.optimole.com/cb:_ga5.2942b/w:auto/h:auto/q:mauto/ig:avif/https://www.notistarz.com/wp-content/uploads/2023/06/imagen_2023-06-30_213141773.png"
+                        class="card-img-top"
+                        alt="Musica">
+
+                    <div class="card-body">
+
+                        <h3 class="card-title">Música</h3>
+
+                        <p class="card-text">
+                            Me gusta escuchar música en mi tiempo libre, especialmente los corridos.
+                        </p>
+
+                        <a href="#planes" class="btn btn-primary">
+                            Conoce más
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- =========== TABS: PESTAÑAS ================= -->
+
+<section>
+
+    <h2>Conoce más sobre mis gustos</h2>
+
+    <!-- nav-tabs muestra los botones como pestañas -->
+    <ul class="nav nav-tabs">
+
+        <li class="nav-item">
+
+            <!-- data-bs-toggle="tab" activa las pestañas -->
+            <!-- data-bs-target conecta el botón con id="programacion" -->
+            <!-- active indica la pestaña que aparece seleccionada -->
+            <button class="nav-link active"
+                    data-bs-toggle="tab"
+                    data-bs-target="#programacion"
+                    type="button">
+                Programación
+            </button>
+        </li>
+
+        <li class="nav-item">
+            <button class="nav-link"
+                    data-bs-toggle="tab"
+                    data-bs-target="#cine"
+                    type="button">
+                Cine
+            </button>
+        </li>
+
+        <li class="nav-item">
+            <button class="nav-link"
+                    data-bs-toggle="tab"
+                    data-bs-target="#videogames">
+                Videogames
+            </button>
+        </li>
+
+    </ul>
+
+    <!-- tab-content contiene la información de las pestañas -->
+    <div class="tab-content mt-3">
+
+        <!-- El id debe coincidir con el data-bs-target del botón -->
+        <!-- show active hace visible este contenido al iniciar -->
+        <div class="tab-pane fade show active" id="programacion">
+            <p>Me gusta aprender HTML, CSS y crear páginas web.</p>
+        </div>
+
+        <!-- Este contenido aparece al seleccionar Cine -->
+        <div class="tab-pane fade" id="cine">
+            <p>Me gustan las películas, especialmente Rocky.</p>
+        </div>
+
+        <!-- Este contenido aparece al seleccionar Lucha libre -->
+        <div class="tab-pane fade" id="videogames">
+            <p>Me gusta juagr videojuegos.</p>+
+        </div>
+
+    </div>
+
+
+</section>
+
+
+    <!-- Lista no ordenada -->
+    <section id="pasatiempos" class="mt-4">
+
+        <h2 class="text-primary">Mis pasatiempos</h2>
+
+        <ul class="list-group">
+            <li class="list-group-item">Jugar videojuegos</li>
+            <li class="list-group-item">Ver películas</li>
+            <li class="list-group-item">Ver a mi novia</li>
+            <li class="list-group-item">Ir al gimnasio</li>
+            <li class="list-group-item">Escuchar música</li>
+        </ul>
+
+    </section>
+
+    <!-- Lista ordenada -->
+    <section id="comidas" class="mt-4">
+
+        <h2 class="text-primary">Mis comidas favoritas</h2>
+
+        <ol class="list-group list-group-numbered">
+            <li class="list-group-item">Tacos</li>
+            <li class="list-group-item">Pizza</li>
+            <li class="list-group-item">Boneless</li>
+        </ol>
+
+    </section>
+
+    <!-- Tabla -->
+    <section id="planes" class="mt-4">
+
+        <h2 class="text-primary">Mis planes para desconectarme</h2>
+
+        <div class="table-responsive">
+
+            <table class="table table-bordered table-striped table-hover">
+
+                <thead class="table-primary">
+                    <tr>
+                        <th>Tiempo disponible</th>
+                        <th>Planes</th>
+                        <th>¿Qué necesito?</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>45 minutos</td>
+                        <td>Jugar un partido</td>
+                        <td>Un Xbox y un control</td>
+                    </tr>
+
+                    <tr>
+                        <td>15 minutos</td>
+                        <td>Escuchar música</td>
+                        <td>Audífonos y una playlist</td>
+                    </tr>
+
+                    <tr>
+                        <td>90 minutos</td>
+                        <td>Ver una película</td>
+                        <td>Una televisión y palomitas</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+    
+
+<!-- =========== LISTA INTERACTIVA DE PENDIENTES =========== -->
+
+<section id="pendientes"
+         class="mt-4 p-4 bg-white rounded-4 shadow-sm">
+
+    <h2 class="text-primary">
+
+        <i class="bi bi-list-check"></i>
+        Mis próximos planes
+
+    </h2>
+
+    <p>Agrega las actividades que te gustaría realizar.</p>
+
+    <!-- Chicos, input permite que el usuario
+    escriba una nueva actividad. -->
+
+    <label for="nuevaTarea" class="form-label">
+        Nueva actividad
+    </label>
+
+    <!-- input-group permite colocar el campo de texto
+    y el botón dentro de un mismo grupo. -->
+
+    <div class="input-group mb-3">
+
+        <input type="text"
+               class="form-control"
+               id="nuevaTarea"
+               placeholder="Escribe un nuevo pendiente...">
+
+        <button type="button"
+                class="btn btn-primary"
+                id="agregarTarea">
+
+            <i class="bi bi-plus-circle"></i>
+            Agregar
+
+        </button>
+
+    </div>
+
+    <!-- ul crea una lista no ordenada.
+    li representa cada elemento de nuestra lista.
+
+    Recuerden que cada id debe ser único.
+    Pueden personalizar las actividades
+    de acuerdo con sus propios gustos. -->
+
+    <ul id="listaTareas" class="list-group mb-3">
+
+        <li id="tarea1" class="list-group-item">
+            Ver la película de Rocky
+        </li>
+
+        <li id="tarea2" class="list-group-item">
+            Aprender más sobre JavaScript
+        </li>
+
+        <li id="tarea3" class="list-group-item">
+            Salir a pasear en moto
+        </li>
+
+    </ul>
+
+    <!-- JavaScript utilizará este botón para
+    eliminar el primer elemento de nuestra lista. -->
+
+    <button type="button"
+            class="btn btn-outline-danger"
+            id="eliminarTarea">
+
+        <i class="bi bi-trash"></i>
+        Eliminar primer pendiente
+
+    </button>
+
+</section>
+
+   <!-- =========== TIENDA DE ERICK =========== -->
+
+<section class="mt-4" id="tienda">
+
+    <h2 class="text-primary text-center">Tienda de Erick</h2>
+
+    <p class="text-center text-secondary">
+        Descubre mis productos de colección.
+    </p>
+
+    <div class="row justify-content-center g-4">
+
+        <!-- tienda -->
+
+        <div class="col-12 col-md-6 col-lg-5">
+
+            <div class="card shadow-sm rounded-4 h-100"
+                 id="tarjetaProducto">
+
+                <img src="img/gta 6.png"
+                     class="img-fluid mx-auto mt-3 rounded-3"
+                     width="250"
+                     alt="GTA VI edición especial">
+
+                <div class="card-body text-center">
+
+                    <span class="badge bg-dark mb-2">
+                        Edición especial
+                    </span>
+
+                    <h5 class="card-title fw-bold">
+                        GTA VI Special Edition
+                    </h5>
+
+                    <p class="card-text text-secondary">
+                        Disfruta la edición especial de GTA VI
+                        y vive una nueva aventura.
+                    </p>
+
+                    <h3 class="text-success fw-bold">
+                        $2,500 MXN
+                    </h3>
+
+                    <p id="mensajeProducto"
+                       class="fw-bold"
+                       style="display: none;"
+                       aria-live="polite">
+                    </p>
+
+                    <div class="d-grid gap-2">
+
+                        <button type="button"
+                                class="btn btn-success"
+                                id="seleccionarProducto">
+
+                            <i class="bi bi-cart-plus"></i>
+                            Agregar al carrito
+
+                        </button>
+
+                        <button type="button"
+                                class="btn btn-outline-danger"
+                                id="retirarProducto">
+
+                            <i class="bi bi-cart-dash"></i>
+                            Retirar producto
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========== CARRITO DE COMPRAS =========== -->
+
+        <div class="col-12 col-md-6 col-lg-5">
+
+            <div class="card shadow-sm rounded-4 overflow-hidden h-100">
+
+                <div class="card-header bg-dark text-white py-3">
+
+                    <i class="bi bi-cart3"></i>
+
+                    Mi carrito de compras
+
+                    <span id="contadorCarrito"
+                          class="badge bg-warning text-dark float-end">
+                        0
+                    </span>
+
+                </div>
+
+                <div class="card-body">
+
+                    <p id="carritoVacio"
+                       class="text-secondary text-center py-3">
+
+                        Tu carrito está vacío.
+
+                    </p>
+
+                    <ul id="listaCarrito"
+                        class="list-group mb-3">
+                    </ul>
+
+                    <hr>
+
+                    <h5>Total de compra:</h5>
+
+                    <h3 id="totalCarrito"
+                        class="text-success fw-bold">
+                        $0.00
+                    </h3>
+
+                </div>
+
+                <div class="card-footer bg-light text-center">
+
+                    <small class="text-secondary">
+                        Gracias por visitar la tienda de Erick.
+                    </small>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+</section> <!-- Cierra la sección de tienda -->
+
+    <!-- Testimonios -->
+<section class="mt-4" id="testimonios">
+    <h2 class="text-primary">Testimonios</h2>
+    <p class="text-center">
+        Esto es lo que dicen los testimonios
+    </p>
+
+    <div class="row g-3">
+
+        <!-- Testimonio 1 -->
+        <div class="col-md-4">
+            <div class="card h-100 text-center p-3">
+                <img src="img/testimonio2.png"
+                    class="rounded-circle mx-auto mb-3"
+                    style="width: 300px !important; height: 300px !important; object-fit: cover;"
+                    alt="Foto de Ana Martínez">
+                <h5>Ana Martínez</h5>
+                <p>Me encanta la página y la sección de lucha libre.</p>
+            </div>
+        </div>
+        <!-- Testimonio 2 -->
+        <div class="col-md-4">
+            <div class="card h-100 text-center p-3">
+
+                <img src="img/testimonio1.png"
+                    class="rounded-circle mx-auto mb-3"
+                    style="width: 300px !important; height: 300px !important; object-fit: cover;"
+                    alt="Foto de Erick Ortega">
+
+                <h5>Erick Ortega</h5>
+
+                <p>Me gusta mucho el diseño de la página y su contenido.</p>
+
+            </div>
+        </div>
+
+        <!-- Testimonio 3 -->
+        <div class="col-md-4">
+            <div class="card h-100 text-center p-3">
+
+                <img src="img/testimonio3.png"
+                    class="rounded-circle mx-auto mb-3"
+                    style="width: 300px !important; height: 300px !important; object-fit: cover;"
+                    alt="Foto de Diego Sotelo">
+
+                <h5>Diego Sotelo</h5>
+
+                <p>La página es muy interesante, creativa y fácil de navegar.</p>
+
+            </div>
+        </div>
+    </div>
+
+</section>
+
+</section>
+</section>
+
+    <!-- Actividad 3, cargamos el javaScript de bootstrap.
+         se usa en componentes interactivos, como los menus desplegables -->
+
+    -------
+    <!-- =========== FORMULARIO DE GUSTOS ================= -->
+
+<!-- Chicos, vamos a crear un formulario para conocer
+
+
+     los gustos y preferencias de quienes visitan nuestra página.
+     Utilizaremos HTML y las clases de Bootstrap que ya conocemos. -->
+
+<section class="mt-4 p-4 border rounded-3 bg-light">
+
+    <h2 class="text-center">¿Qué tanto tenemos en común?</h2>
+
+    <p class="text-center">Cuéntame un poco sobre ti y comparte tus gustos.</p>
+
+    <!-- form agrupa todos los campos de nuestro formulario -->
+    <!-- Por ahora no enviaremos información a una base de datos -->
+    <form id="formularioGustos">
+
+        <!-- =========== INPUT: NOMBRE ================= -->
+
+        <!-- Chicos, label muestra el nombre del campo -->
+        <!-- El atributo for se conecta con el id del input -->
+        <label for="nombre" class="form-label">
+            ¿Cómo te llamas?
+        </label>
+
+        <!-- input permite escribir información -->
+        <!-- type="text" indica que recibiremos texto -->
+        <!-- form-control aplica el diseño de Bootstrap -->
+        <!-- required indica que debemos completar este campo -->
+        <input type="text"
+               class="form-control mb-3"
+               id="nombre"
+               placeholder="Escribe tu nombre"
+               required>
+
+
+        <!-- =========== SELECT: TEMA FAVORITO ================= -->
+
+        <!-- select permite elegir una opción de una lista -->
+        <label for="tema" class="form-label">
+            ¿Qué tema te gusta más?
+        </label>
+
+        <!-- form-select aplica el diseño de Bootstrap -->
+        <!-- Cada option representa una opción disponible -->
+        <select class="form-select mb-3" id="tema" required>
+
+            <option value="" selected disabled>
+                Selecciona una opción
+            </option>
+
+            <option value="finanzas">finanzas</option>
+            <option value="cine">Cine</option>
+            <option value="Gimnasio">Gimnasio</option>
+            <option value="videojuegos">Videojuegos</option>
+
+        </select>
+
+
+        <!-- =========== CHECKBOX: PASATIEMPOS ================= -->
+
+        <!-- Chicos, checkbox permite seleccionar varias opciones -->
+        <!-- form-check es la clase de Bootstrap para este grupo -->
+
+        <p>¿Qué haces en tu tiempo libre?</p>
+
+        <div class="form-check">
+
+            <input class="form-check-input"
+                   type="checkbox"
+                   id="videojuegos"
+                   checked>
+
+            <!-- for debe coincidir con id="videojuegos" -->
+            <!-- checked indica que inicia seleccionada -->
+            <label class="form-check-label" for="videojuegos">
+                Jugar videojuegos
+            </label>
+
+        </div>
+
+        <div class="form-check">
+
+            <input class="form-check-input"
+                   type="checkbox"
+                   id="peliculas">
+
+            <label class="form-check-label" for="peliculas">
+                Ver películas
+            </label>
+
+        </div>
+
+        <div class="form-check mb-3">
+
+            <input class="form-check-input"
+                   type="checkbox"
+                   id="Gimnasio">
+
+            <label class="form-check-label" for="Gimnasio">
+                Ir al gimnasio
+            </label>
+
+        </div>
+
+
+        <!-- =========== RADIO: MÚSICA FAVORITA ================= -->
+
+        <!-- Chicos, radio permite seleccionar una sola opción -->
+        <!-- Todos utilizan el mismo name="musica" -->
+        <!-- Esto hace que funcionen como un solo grupo -->
+
+        <p>¿Qué música prefieres?</p>
+
+        <div class="form-check">
+
+            <input class="form-check-input"
+                   type="radio"
+                   name="musica"
+                   id="Corridos"
+                   checked>
+
+            <!-- checked selecciona Rock al abrir la página -->
+            <label class="form-check-label" for="Corridos">
+                Corridos
+            </label>
+
+        </div>
+
+        <div class="form-check">
+
+            <input class="form-check-input"
+                   type="radio"
+                   name="musica"
+                   id="Reggaeton">
+
+            <label class="form-check-label" for="Reggaeton">
+                Reggaeton
+            </label>
+
+        </div>
+
+        <div class="form-check mb-3">
+
+            <input class="form-check-input"
+                   type="radio"
+                   name="musica"
+                   id="otro">
+
+            <label class="form-check-label" for="otro">
+                Otro género
+            </label>
+
+        </div>
+
+
+        <!-- =========== TEXTAREA: RECOMENDACIÓN ================= -->
+
+        <!-- textarea permite escribir textos de varias líneas -->
+        <!-- rows="3" indica la altura inicial del espacio -->
+
+        <label for="recomendacion" class="form-label">
+            Recomiéndame una película, canción o videojuego
+        </label>
+
+        <textarea class="form-control mb-3"
+                  id="recomendacion"
+                  rows="3"
+                  placeholder="Escribe aquí tu recomendación..."></textarea>
+
+
+        <!-- =========== BOTÓN DEL FORMULARIO ================= -->
+
+        <!-- type="submit" permite activar el envío del formulario -->
+        <!-- btn y btn-primary aplican el diseño de Bootstrap -->
+        <button type="submit" class="btn btn-primary">
+            Enviar respuestas
+        </button>
+
+    </form>
+
+</section>
+   
+
+<!-- Chicos, utilizaremos enlaces e iconos de Bootstrap.
+     target="_blank" abre el enlace en una pestaña nueva.
+     href indica la dirección de nuestra red social. -->
+
+<div class="redes-sociales d-flex gap-3">
+
+    <!-- Instagram -->
+    <a href="https://www.instagram.com/"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="instagram"
+       aria-label="Instagram">
+        <i class="bi bi-instagram"></i>
+    </a>
+
+    <!-- TikTok -->
+    <a href="https://www.tiktok.com/"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="tiktok"
+       aria-label="TikTok">
+        <i class="bi bi-tiktok"></i>
+    </a>
+
+    <!-- Facebook -->
+    <a href="https://www.facebook.com/"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="facebook"
+       aria-label="Facebook">
+        <i class="bi bi-facebook"></i>
+    </a>
+
+    <!-- YouTube -->
+    <a href="https://www.youtube.com/"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="youtube"
+       aria-label="YouTube">
+        <i class="bi bi-youtube"></i>
+    </a>
+
+    <!-- WhatsApp -->
+    <a href="https://www.whatsapp.com/"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="whatsapp"
+       aria-label="WhatsApp">
+        <i class="bi bi-whatsapp"></i>
+    </a>
+
+</div>
+
+
+        <a href="#inicio" class="btn btn-outline-primary">
+            Volver al inicio
+        </a>
+
+    </footer>
+</main>
+
+<!-- JavaScript de Bootstrap -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+</body>
+</html>
